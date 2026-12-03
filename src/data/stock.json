@@ -1,5 +1,126 @@
 [
   {
+    "code": "122531",
+    "make": "XCMG",
+    "model": "XCT80L6",
+    "year": "2018",
+    "brief": "80 t crane",
+    "capacity": 80,
+    "note": "2018 manufacture reported. The listing states normal working condition, original paint and no accident. Confirm the nameplate, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122531_0.webp",
+      "/catalogue-images/122531_1.webp",
+      "/catalogue-images/122531_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-03",
+    "priceUsd": 89254
+  },
+  {
+    "code": "122530",
+    "make": "SANY",
+    "model": "1300C7-8",
+    "year": "2025",
+    "brief": "130 t crane / 70 m main boom / 17.5 m jib",
+    "capacity": 130,
+    "note": "October 2025 manufacture reported; four-axle configuration, 38 t counterweight and auxiliary winch. The listing prioritises export. Confirm the complete nameplate designation, current readings, price and availability.",
+    "images": [
+      "/catalogue-images/122530_0.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-03"
+  },
+  {
+    "code": "122529",
+    "make": "SANY",
+    "model": "250 t crawler crane (model to confirm)",
+    "year": "2012",
+    "brief": "250 t crawler crane / 16.5 m base boom",
+    "capacity": 250,
+    "note": "December 2012 manufacture reported. Included equipment is stated as 3 m, 6 m and 12 m boom sections, two additional 12 m sections, 150 t and 80 t hooks, a 15 t hook, and a head frame without its pulley. Confirm the exact nameplate model, complete boom inventory, current condition and availability.",
+    "images": [
+      "/catalogue-images/122529_0.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-03",
+    "priceUsd": 114657
+  },
+  {
+    "code": "122528",
+    "make": "ZOOMLION",
+    "model": "100V6-1",
+    "year": "2023",
+    "brief": "100 t crane / 23.5 t counterweight",
+    "capacity": 100,
+    "note": "February 2023 manufacture reported. The listing includes 23.5 t counterweight, jib assembly, and main and auxiliary hooks. Confirm the nameplate, current readings, configuration and availability.",
+    "images": [
+      "/catalogue-images/122528_0.webp",
+      "/catalogue-images/122528_1.webp",
+      "/catalogue-images/122528_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-03",
+    "priceUsd": 133881
+  },
+  {
+    "code": "122527",
+    "make": "ZOOMLION",
+    "model": "55H",
+    "year": "2025",
+    "brief": "55 t crane / 15 t counterweight",
+    "capacity": 55,
+    "note": "December 2025 manufacture reported. The listing describes a near-new, fully paid unit with 15 t counterweight. Confirm the nameplate, current readings, condition and availability.",
+    "images": [
+      "/catalogue-images/122527_0.webp",
+      "/catalogue-images/122527_1.webp",
+      "/catalogue-images/122527_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-03",
+    "priceUsd": 119806
+  },
+  {
+    "code": "122526",
+    "make": "ZOOMLION",
+    "model": "800 t all-terrain crane (model to confirm)",
+    "year": "2020",
+    "brief": "800 t all-terrain crane / superlift / 45 m wind-power boom",
+    "capacity": 800,
+    "note": "2020 manufacture and 800 t capacity are reported; Zoomlion branding is visible on the photographed machine. The stated package includes 135 t counterweight with self-assembly equipment, superlift system, 45 m wind-power boom, 110 t hook and four outrigger pads. Confirm the exact nameplate model, current readings, complete configuration and availability.",
+    "images": [
+      "/catalogue-images/122526_0.webp",
+      "/catalogue-images/122526_1.webp",
+      "/catalogue-images/122526_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-03",
+    "priceUsd": 772388
+  },
+  {
+    "code": "122525",
+    "make": "ZOOMLION",
+    "model": "55H",
+    "year": "2023",
+    "brief": "55 t crane / 15 t counterweight",
+    "capacity": 55,
+    "note": "February 2023 manufacture reported. The listing describes a unit in Northeast China with 15 t counterweight, jib and two hooks. Confirm the nameplate, current readings, condition and availability.",
+    "images": [
+      "/catalogue-images/122525_0.webp",
+      "/catalogue-images/122525_1.webp",
+      "/catalogue-images/122525_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-03",
+    "priceUsd": 100410
+  },
+  {
     "code": "122524",
     "make": "ZOOMLION",
     "model": "250A",
