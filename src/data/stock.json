@@ -1,5 +1,158 @@
 [
   {
+    "code": "122542",
+    "make": "XCMG",
+    "model": "XCT110",
+    "year": "2019",
+    "brief": "110 t crane / 73 m main boom / 40 t counterweight",
+    "capacity": 110,
+    "note": "July 2019 manufacture reported. The listing states a seven-section 73 m main boom, 40 t counterweight, China V Weichai engines and approximately 56,000 km. Attachments are reported complete. Confirm current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122542_0.webp",
+      "/catalogue-images/122542_1.webp",
+      "/catalogue-images/122542_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-04",
+    "priceUsd": 133881
+  },
+  {
+    "code": "122540",
+    "make": "XCMG",
+    "model": "95 t all-terrain crane (model to confirm)",
+    "year": "2019",
+    "brief": "95 t all-terrain crane / 58 m main boom / 29 t counterweight",
+    "capacity": 95,
+    "note": "October 2019 manufacture and 95 t capacity are reported; XCMG branding is visible on the photographed four-axle crane. The listing states a six-section 58 m main boom and 29 t counterweight. Confirm the exact nameplate model, current readings, configuration and availability.",
+    "images": [
+      "/catalogue-images/122540_0.webp",
+      "/catalogue-images/122540_1.webp",
+      "/catalogue-images/122540_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-04",
+    "priceUsd": 109851
+  },
+  {
+    "code": "122539",
+    "make": "ZOOMLION",
+    "model": "801VS5",
+    "year": "2024",
+    "brief": "80 t crane / 21.5 t counterweight",
+    "capacity": 80,
+    "note": "2024 manufacture reported. The listing states a high-specification 80 t crane with 21.5 t counterweight, jib and hooks. Confirm the nameplate, current readings, detailed configuration and availability.",
+    "images": [
+      "/catalogue-images/122539_0.webp",
+      "/catalogue-images/122539_1.webp",
+      "/catalogue-images/122539_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-04",
+    "priceUsd": 127015
+  },
+  {
+    "code": "122538",
+    "make": "ZOOMLION",
+    "model": "1100V7",
+    "year": "2020",
+    "brief": "110 t crane / 2,000+ h / 15,000 km",
+    "capacity": 110,
+    "note": "2020 year reported. The listing reports more than 2,000 working hours and approximately 15,000 km. Confirm the nameplate, current readings, complete configuration, price and availability.",
+    "images": [
+      "/catalogue-images/122538_0.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-04"
+  },
+  {
+    "code": "122537",
+    "make": "SANY",
+    "model": "STC250E5-2",
+    "year": "2021",
+    "brief": "25 t crane / China V",
+    "capacity": 25,
+    "note": "June 2021 manufacture and China V emissions reported. Confirm the nameplate, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122537_0.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-04",
+    "priceUsd": 44627
+  },
+  {
+    "code": "122535",
+    "make": "ZOOMLION",
+    "model": "35H",
+    "year": "2021",
+    "brief": "35 t crane / 44 m main boom / 2.5 t counterweight",
+    "capacity": 35,
+    "note": "April 2021 year reported. The listing states a 44 m main boom and 2.5 t counterweight. Confirm the nameplate, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122535_0.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-04",
+    "priceUsd": 61791
+  },
+  {
+    "code": "122534",
+    "make": "SANY",
+    "model": "STC250C5",
+    "year": "2020",
+    "brief": "25 t crane / 41 m main boom / Weichai WP7",
+    "capacity": 25,
+    "note": "2020 year reported. The listing states a 41 m main boom and Weichai WP7 300 hp engine, with inspection and compulsory insurance through April 2027. Confirm the nameplate, current readings, documents, condition and availability.",
+    "images": [
+      "/catalogue-images/122534_0.webp",
+      "/catalogue-images/122534_1.webp",
+      "/catalogue-images/122534_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-04",
+    "priceUsd": 44284
+  },
+  {
+    "code": "122533",
+    "make": "SANY",
+    "model": "SAC2200",
+    "year": "2015",
+    "brief": "220 t all-terrain crane / 62 m main boom / 36 m hydraulic luffing jib",
+    "capacity": 220,
+    "note": "2015 year reported; SAC2200 is visible on the photographed boom. The listing states a 62 m main boom, 36 m hydraulically luffing jib, 78 t counterweight, four outrigger boxes, Mercedes-Benz engine, ZF transmission and Kessler axles. Confirm current readings, complete configuration, condition and availability.",
+    "images": [
+      "/catalogue-images/122533_0.webp",
+      "/catalogue-images/122533_1.webp",
+      "/catalogue-images/122533_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-04",
+    "priceUsd": 159627
+  },
+  {
+    "code": "122532",
+    "make": "SANY",
+    "model": "110 t crawler crane (model to confirm)",
+    "year": "2024",
+    "brief": "110 t crawler crane / auxiliary winch",
+    "capacity": 110,
+    "note": "2024 manufacture and 110 t crawler-crane capacity are reported; SANY branding is visible on the photographed machine. The listing states an unused auxiliary winch. Confirm the exact nameplate model, current readings, boom configuration, condition and availability.",
+    "images": [
+      "/catalogue-images/122532_0.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-04",
+    "priceUsd": 154478
+  },
+  {
     "code": "122531",
     "make": "XCMG",
     "model": "XCT80L6",
