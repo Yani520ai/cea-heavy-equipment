@@ -1,5 +1,23 @@
 [
   {
+    "code": "122544",
+    "make": "ZOOMLION",
+    "model": "35H",
+    "year": "2020",
+    "brief": "35 t crane / 44 m main boom / 2.5 t counterweight",
+    "capacity": 35,
+    "note": "May 2020 manufacture reported. The listing states a 44 m main boom, 2.5 t counterweight and more than 7,000 working hours. Confirm the nameplate, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122544_0.webp",
+      "/catalogue-images/122544_1.webp",
+      "/catalogue-images/122544_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-05",
+    "priceUsd": 60075
+  },
+  {
     "code": "122542",
     "make": "XCMG",
     "model": "XCT110",
@@ -71,18 +89,18 @@
   {
     "code": "122537",
     "make": "SANY",
-    "model": "STC250E5-2",
+    "model": "STC250C5-2",
     "year": "2021",
     "brief": "25 t crane / China V",
     "capacity": 25,
-    "note": "June 2021 manufacture and China V emissions reported. Confirm the nameplate, current readings, detailed condition and availability.",
+    "note": "June 2021 manufacture and China V emissions reported. The source record was updated on 5 December from STC250E5-2 to STC250C5-2. Confirm the nameplate, current readings, detailed condition and availability.",
     "images": [
       "/catalogue-images/122537_0.webp"
     ],
     "category": "crane",
     "releaseRequired": false,
     "listedOn": "2026-12-04",
-    "priceUsd": 44627
+    "priceUsd": 48060
   },
   {
     "code": "122535",
