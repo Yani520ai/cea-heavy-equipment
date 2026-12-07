@@ -1,5 +1,58 @@
 [
   {
+    "code": "122547",
+    "make": "SANY",
+    "model": "STC250C5-6",
+    "year": "2022",
+    "brief": "25 t crane / China VI / 7,100 h / 10,000 km",
+    "capacity": 25,
+    "note": "November 2022 manufacture reported. The listing states China VI emissions, approximately 7,100 working hours and 10,000 km, and two recently replaced tyres. Confirm the nameplate, current readings, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122547_0.webp",
+      "/catalogue-images/122547_1.webp",
+      "/catalogue-images/122547_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-07",
+    "priceUsd": 55955
+  },
+  {
+    "code": "122546",
+    "make": "ZOOMLION",
+    "model": "250H",
+    "year": "2022",
+    "brief": "25 t crane / 43 m main boom / 3,000 h / 15,000 km",
+    "capacity": 25,
+    "note": "September 2022 manufacture reported. The nameplate confirms 25,000 kg rated lifting capacity. The listing states a 43 m main boom, 34 t gross weight, Weichai engine, China VI emissions, approximately 3,000 working hours and 15,000 km. Confirm current readings, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122546_0.webp",
+      "/catalogue-images/122546_1.webp",
+      "/catalogue-images/122546_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-07",
+    "priceUsd": 57500
+  },
+  {
+    "code": "122545",
+    "make": "SANY",
+    "model": "STC2000C8-8",
+    "year": "2025",
+    "brief": "200 t crane / 88 m main boom / 60 t counterweight",
+    "capacity": 200,
+    "note": "Nameplate: December 2025 production and 200 t rated lifting capacity at 3 m radius. The listing states an 88 m main boom, 60 t counterweight and no jib; the unit is described as not registered for road use. Confirm current readings, documents, complete configuration and availability.",
+    "images": [
+      "/catalogue-images/122545_0.webp",
+      "/catalogue-images/122545_1.webp",
+      "/catalogue-images/122545_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-07"
+  },
+  {
     "code": "122544",
     "make": "ZOOMLION",
     "model": "35H",
@@ -1355,14 +1408,15 @@
     "make": "XCMG",
     "model": "25K5C",
     "year": "2019",
-    "brief": "China V as listed",
+    "brief": "25 t crane / China V",
     "capacity": 25,
-    "note": "Reported Jun 2019; located in Shandong.",
+    "note": "October 2019 manufacture and China V emissions reported. Confirm the nameplate, current readings, documents, detailed condition and availability.",
     "images": [
       "/catalogue-images/122442_0.webp"
     ],
     "category": "crane",
-    "releaseRequired": false
+    "releaseRequired": false,
+    "priceUsd": 39478
   },
   {
     "code": "122441",
