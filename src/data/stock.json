@@ -1,5 +1,57 @@
 [
   {
+    "code": "122550",
+    "make": "ZOOMLION",
+    "model": "ZTC550H552",
+    "year": "2019",
+    "brief": "55 t crane / 48 m main boom / 11.5 t counterweight",
+    "capacity": 55,
+    "note": "December 2019 manufacture reported. The listing states a one-owner unit with a 48 m main boom and 11.5 t counterweight. Confirm the nameplate, current readings, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122550_0.webp",
+      "/catalogue-images/122550_1.webp",
+      "/catalogue-images/122550_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-08",
+    "priceUsd": 72090
+  },
+  {
+    "code": "122549",
+    "make": "SANY",
+    "model": "600T5",
+    "year": "2021",
+    "brief": "60 t crane / 47.5 m main boom / 15.1 t counterweight",
+    "capacity": 60,
+    "note": "March 2021 manufacture reported. The listing states a 47.5 m main boom, 15.1 t counterweight, approximately 10,000 working hours and 18,000 km. Compulsory insurance and inspection are reported through April and May 2027 respectively. Confirm the nameplate, current readings, documents and availability.",
+    "images": [
+      "/catalogue-images/122549_0.webp",
+      "/catalogue-images/122549_1.webp",
+      "/catalogue-images/122549_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-08"
+  },
+  {
+    "code": "122548",
+    "make": "SANY",
+    "model": "1300C8",
+    "year": "2022",
+    "brief": "130 t crane / 85.5 m main boom / 57 t counterweight",
+    "capacity": 130,
+    "note": "Nameplate: February 2022 production. The listing states an 85.5 m main boom, 57 t counterweight, 17.5 m jib, 9.5 m extension, four outrigger pads, approximately 6,000 working hours and 28,000 km. Confirm the rated-capacity plate, current readings, documents, complete configuration and availability.",
+    "images": [
+      "/catalogue-images/122548_0.webp",
+      "/catalogue-images/122548_1.webp",
+      "/catalogue-images/122548_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-08"
+  },
+  {
     "code": "122547",
     "make": "SANY",
     "model": "STC250C5-6",
