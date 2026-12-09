@@ -1,5 +1,73 @@
 [
   {
+    "code": "122558",
+    "make": "ZOOMLION",
+    "model": "ZTC110V753",
+    "year": "2018",
+    "brief": "110 t crane / 72 m main boom / 40 t counterweight",
+    "capacity": 110,
+    "note": "March 2018 manufacture reported. The listing states China V emissions, a 72 m main boom, 40 t counterweight, dual Weichai engines, three hooks, three jib sections, approximately 8,000 working hours and more than 40,000 km. No auxiliary winch is reported. Confirm the nameplate, current readings, complete configuration, documents and availability.",
+    "images": [
+      "/catalogue-images/122558_0.webp",
+      "/catalogue-images/122558_1.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-09"
+  },
+  {
+    "code": "122556",
+    "make": "SANY",
+    "model": "SCC1100A-8",
+    "year": "2025",
+    "brief": "110 t crawler crane / 49 m boom / 46.8 t counterweight",
+    "capacity": 110,
+    "note": "2025 manufacture reported. The listing states a 49 m boom in wind-power configuration and 46.8 t counterweight. Confirm the nameplate, current configuration, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122556_0.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-09"
+  },
+  {
+    "code": "122555",
+    "make": "XCMG",
+    "model": "70KC",
+    "year": "2019",
+    "brief": "70 t crane / 48 m main boom",
+    "capacity": 70,
+    "note": "August 2019 manufacture reported. The listing states a 48 m main boom. Confirm the nameplate, current readings, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122555_0.webp",
+      "/catalogue-images/122555_1.webp",
+      "/catalogue-images/122555_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-09",
+    "priceUsd": 72090
+  },
+  {
+    "code": "122553",
+    "make": "SANY",
+    "model": "80T6",
+    "year": "2019",
+    "brief": "80 t crane / China V",
+    "capacity": 80,
+    "note": "2019 manufacture reported. The listing states China V emissions. Confirm the full model designation on the nameplate, current readings, complete configuration, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122553_0.webp",
+      "/catalogue-images/122553_1.webp",
+      "/catalogue-images/122553_2.webp",
+      "/catalogue-images/122553_3.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-09",
+    "priceUsd": 89254
+  },
+  {
     "code": "122550",
     "make": "ZOOMLION",
     "model": "ZTC550H552",
