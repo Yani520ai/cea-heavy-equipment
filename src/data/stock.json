@@ -1,5 +1,115 @@
 [
   {
+    "code": "122564",
+    "make": "XCMG",
+    "model": "XCT25",
+    "year": "2020",
+    "brief": "25 t crane / 42 m five-section boom / China VI-B",
+    "capacity": 25,
+    "note": "March 2020 manufacture reported. The listing states China VI-B emissions, a 42 m five-section boom, Sinotruk MAN engine, pilot controls, approximately 8,900 working hours and 7,500 km. Confirm the nameplate, current readings, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122564_0.webp",
+      "/catalogue-images/122564_1.webp",
+      "/catalogue-images/122564_2.webp",
+      "/catalogue-images/122564_3.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-10",
+    "priceUsd": 48575
+  },
+  {
+    "code": "122563",
+    "make": "XCMG",
+    "model": "25K5C-1",
+    "year": "2021",
+    "brief": "25 t crane / China VI / 5,300 h / 9,800 km",
+    "capacity": 25,
+    "note": "July 2021 manufacture reported. The listing states China VI emissions, approximately 5,300 working hours and 9,800 km. Confirm the nameplate, current readings, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122563_0.webp",
+      "/catalogue-images/122563_1.webp",
+      "/catalogue-images/122563_2.webp",
+      "/catalogue-images/122563_3.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-10",
+    "priceUsd": 50291
+  },
+  {
+    "code": "122562",
+    "make": "SANY",
+    "model": "2000C8-8",
+    "year": "2025",
+    "brief": "200 t crane / 90 m eight-section boom / 61 t counterweight",
+    "capacity": 200,
+    "note": "2025 manufacture reported. The listing states a 90 m eight-section main boom, 61 t counterweight, 17.5 m jib, 75 t and 9 t hooks, and 445-section tyres. Confirm the nameplate, current readings, complete configuration, documents and availability.",
+    "images": [
+      "/catalogue-images/122562_0.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-10"
+  },
+  {
+    "code": "122561",
+    "make": "ZOOMLION",
+    "model": "10 t truck-mounted crane (model to confirm)",
+    "year": "2024",
+    "brief": "10 t truck-mounted crane / Yuchai 200 hp",
+    "capacity": 10,
+    "note": "August 2024 manufacture and 10 t capacity are reported; ZOOMLION branding is visible on the photographed truck-mounted crane. The listing states a Yuchai 200 hp engine and compulsory insurance and inspection through August 2027. Confirm the exact nameplate model, current readings, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122561_0.webp",
+      "/catalogue-images/122561_1.webp",
+      "/catalogue-images/122561_2.webp",
+      "/catalogue-images/122561_3.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-10",
+    "priceUsd": 36731
+  },
+  {
+    "code": "122560",
+    "make": "XCMG",
+    "model": "XCT8",
+    "year": "2020",
+    "brief": "8 t crane / single hook",
+    "capacity": 8,
+    "note": "Nameplate: December 2020 production and 8,000 kg rated lifting capacity. The listing states a single-hook configuration and compulsory insurance through June 2027. Confirm current readings, documents, complete configuration, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122560_0.webp",
+      "/catalogue-images/122560_1.webp",
+      "/catalogue-images/122560_2.webp",
+      "/catalogue-images/122560_3.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-10",
+    "priceUsd": 37761
+  },
+  {
+    "code": "122559",
+    "make": "ZOOMLION",
+    "model": "100V5",
+    "year": "2024",
+    "brief": "100 t crane / 22.5 t counterweight / 1,000+ h",
+    "capacity": 100,
+    "note": "August 2024 manufacture reported. The listing states 22.5 t counterweight, an auxiliary counterweight package and more than 1,000 working hours. Confirm the nameplate, current readings, complete configuration, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122559_0.webp",
+      "/catalogue-images/122559_1.webp",
+      "/catalogue-images/122559_2.webp",
+      "/catalogue-images/122559_3.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-10",
+    "priceUsd": 142463
+  },
+  {
     "code": "122558",
     "make": "ZOOMLION",
     "model": "ZTC110V753",
