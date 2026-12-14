@@ -1,5 +1,23 @@
 [
   {
+    "code": "122567",
+    "make": "SANY",
+    "model": "400T",
+    "year": "2021",
+    "brief": "40 t crane / China V",
+    "capacity": 40,
+    "note": "February 2021 manufacture and China V emissions are reported. SANY branding and the 40 t-class crane configuration are visible in the photographed unit. Confirm the nameplate, current readings, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122567_0.webp",
+      "/catalogue-images/122567_1.webp",
+      "/catalogue-images/122567_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-14",
+    "priceUsd": 61791
+  },
+  {
     "code": "122565",
     "make": "SANY",
     "model": "SAC130T",
@@ -17,24 +35,6 @@
     "category": "crane",
     "releaseRequired": false,
     "listedOn": "2026-12-14"
-  },
-  {
-    "code": "122567",
-    "make": "SANY",
-    "model": "400T",
-    "year": "2021",
-    "brief": "40 t crane / China V",
-    "capacity": 40,
-    "note": "February 2021 manufacture and China V emissions are reported. SANY branding and the 40 t-class crane configuration are visible in the photographed unit. Confirm the nameplate, current readings, documents, detailed condition and availability.",
-    "images": [
-      "/catalogue-images/122567_0.webp",
-      "/catalogue-images/122567_1.webp",
-      "/catalogue-images/122567_2.webp"
-    ],
-    "category": "crane",
-    "releaseRequired": false,
-    "listedOn": "2026-12-14",
-    "priceUsd": 61791
   },
   {
     "code": "122564",
