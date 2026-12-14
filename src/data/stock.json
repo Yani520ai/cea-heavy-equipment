@@ -1,5 +1,42 @@
 [
   {
+    "code": "122565",
+    "make": "SANY",
+    "model": "SAC130T",
+    "year": "2019",
+    "brief": "130 t all-terrain crane / 73 m main boom / 18 m jib",
+    "capacity": 130,
+    "note": "Nameplate: January 2019 production. The listing states a 73 m main boom, 18 m jib, 50.5 t counterweight, 80 t main hook and 10 t auxiliary hook. The photographed display shows 12,943 h and 34,795 km total; confirm current readings, complete configuration, documents and availability.",
+    "images": [
+      "/catalogue-images/122565_0.webp",
+      "/catalogue-images/122565_1.webp",
+      "/catalogue-images/122565_2.webp",
+      "/catalogue-images/122565_3.webp",
+      "/catalogue-images/122565_4.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-14"
+  },
+  {
+    "code": "122567",
+    "make": "SANY",
+    "model": "400T",
+    "year": "2021",
+    "brief": "40 t crane / China V",
+    "capacity": 40,
+    "note": "February 2021 manufacture and China V emissions are reported. SANY branding and the 40 t-class crane configuration are visible in the photographed unit. Confirm the nameplate, current readings, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122567_0.webp",
+      "/catalogue-images/122567_1.webp",
+      "/catalogue-images/122567_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-14",
+    "priceUsd": 61791
+  },
+  {
     "code": "122564",
     "make": "XCMG",
     "model": "XCT25",
@@ -1646,7 +1683,7 @@
     ],
     "category": "crane",
     "releaseRequired": false,
-    "priceUsd": 39478
+    "priceUsd": 36866
   },
   {
     "code": "122441",
