@@ -1,5 +1,42 @@
 [
   {
+    "code": "122570",
+    "make": "XCMG",
+    "model": "XCT75L5",
+    "year": "2016",
+    "brief": "75 t crane / 48 m main boom / 15 t counterweight",
+    "capacity": 75,
+    "note": "Late-2016 manufacture and 2017 registration are reported. The listing states a 48 m main boom, 15 t counterweight and normal operating condition with no accident. Confirm the nameplate, registration documents, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122570_0.webp",
+      "/catalogue-images/122570_1.webp",
+      "/catalogue-images/122570_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-15",
+    "priceUsd": 68657
+  },
+  {
+    "code": "122569",
+    "make": "ZOOMLION",
+    "model": "ZTC251V",
+    "year": "2017",
+    "brief": "25 t crane",
+    "capacity": 25,
+    "note": "December 2017 manufacture and March 2018 registration are reported; ZTC251V is visible on the photographed boom. Confirm the nameplate, registration documents, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122569_0.webp",
+      "/catalogue-images/122569_1.webp",
+      "/catalogue-images/122569_2.webp",
+      "/catalogue-images/122569_3.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-15",
+    "priceUsd": 34328
+  },
+  {
     "code": "122567",
     "make": "SANY",
     "model": "400T",
