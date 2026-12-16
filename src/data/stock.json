@@ -1,5 +1,91 @@
 [
   {
+    "code": "122575",
+    "make": "XCMG",
+    "model": "QY25K5A",
+    "year": "2017",
+    "brief": "25 t crane",
+    "capacity": 25,
+    "note": "The listing reports June 2017 manufacture, normal operating condition and no accident. The photographed XCMG chassis plate shows a June 2017 production date. Confirm the crane nameplate, registration documents, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122575_0.webp",
+      "/catalogue-images/122575_1.webp",
+      "/catalogue-images/122575_2.webp",
+      "/catalogue-images/122575_3.webp",
+      "/catalogue-images/122575_4.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-16",
+    "priceUsd": 30690
+  },
+  {
+    "code": "122574",
+    "make": "ZOOMLION",
+    "model": "70V5",
+    "year": "2019",
+    "brief": "70 t crane / 14 t counterweight reported",
+    "capacity": 70,
+    "note": "The listing reports a 14 t counterweight, company registration and insurance valid through March 2027. ZOOMLION branding and the crane configuration are visible in the photographed unit. Confirm the full model designation, nameplate, registration documents, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122574_0.webp",
+      "/catalogue-images/122574_1.webp",
+      "/catalogue-images/122574_2.webp",
+      "/catalogue-images/122574_3.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-16"
+  },
+  {
+    "code": "122573",
+    "make": "XCMG",
+    "model": "QY100K5C",
+    "year": "2024",
+    "brief": "100 t crane / 50.5 m main boom / 31 t counterweight",
+    "capacity": 100,
+    "note": "The listing reports 2024 manufacture, a 50.5 m main boom and 31 t counterweight. XCMG branding and the crane configuration are visible in the photographed units. Confirm the specific unit, crane nameplate, full configuration, current readings, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122573_0.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-16"
+  },
+  {
+    "code": "122572",
+    "make": "XCMG",
+    "model": "50KC-1",
+    "year": "2022",
+    "brief": "50 t crane / 45.5 m main boom",
+    "capacity": 50,
+    "note": "The listing reports 2022 manufacture, complete documents, a 45.5 m main boom and excellent condition. XCMG branding and the crane configuration are visible in the photographed unit. Confirm the crane nameplate, registration documents, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122572_0.webp",
+      "/catalogue-images/122572_1.webp",
+      "/catalogue-images/122572_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-16"
+  },
+  {
+    "code": "122571",
+    "make": "SANY",
+    "model": "STC200T5",
+    "year": "2019",
+    "brief": "20 t crane",
+    "capacity": 20,
+    "note": "The listing reports September 2019 manufacture and current annual inspection and compulsory insurance. SANY branding and the STC200T5 marking are visible on the photographed boom. Confirm the crane nameplate, registration documents, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122571_0.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-16",
+    "priceUsd": 33127
+  },
+  {
     "code": "122570",
     "make": "XCMG",
     "model": "XCT75L5",
