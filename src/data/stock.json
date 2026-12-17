@@ -1,5 +1,27 @@
 [
   {
+    "code": "122576",
+    "make": "SANY",
+    "model": "STC200C5",
+    "year": "2019",
+    "brief": "20 t crane / 7,622 h reported",
+    "capacity": 20,
+    "note": "May 2019 manufacture is reported. The photographed display shows 7,622 operating hours; the listing states push-rod controls, regular maintenance and excellent condition. SANY branding and the STC200C5 crane configuration are visible in the photographed unit. Confirm the crane nameplate, current mileage and hours, registration documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122576_0.webp",
+      "/catalogue-images/122576_1.webp",
+      "/catalogue-images/122576_2.webp",
+      "/catalogue-images/122576_3.webp",
+      "/catalogue-images/122576_4.webp",
+      "/catalogue-images/122576_5.webp",
+      "/catalogue-images/122576_6.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-17",
+    "priceUsd": 27257
+  },
+  {
     "code": "122575",
     "make": "XCMG",
     "model": "QY25K5A",
