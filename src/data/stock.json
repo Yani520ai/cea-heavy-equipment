@@ -1,5 +1,122 @@
 [
   {
+    "code": "122581",
+    "make": "ZOOMLION",
+    "model": "ZTC250A",
+    "year": "2020",
+    "brief": "Two-unit package / 25 t cranes",
+    "capacity": 25,
+    "note": "The listing reports two one-owner 2020 ZOOMLION 250A cranes offered as a package, with no accident damage, welding or structural reinforcement. ZOOMLION branding and the crane configuration are visible in the supplied photographs. Confirm both crane nameplates, registration documents, current readings, individual condition and availability.",
+    "images": [
+      "/catalogue-images/122581_0.webp",
+      "/catalogue-images/122581_1.webp",
+      "/catalogue-images/122581_2.webp",
+      "/catalogue-images/122581_3.webp",
+      "/catalogue-images/122581_4.webp",
+      "/catalogue-images/122581_5.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-19",
+    "priceUsd": 68657
+  },
+  {
+    "code": "122580",
+    "make": "ZOOMLION",
+    "model": "ZTC550V",
+    "year": "2017–2018",
+    "brief": "Three-unit lot / 55 t cranes",
+    "capacity": 55,
+    "note": "The listing offers three 55 t ZOOMLION cranes: one manufactured in 2018 and two in 2017. Photographed nameplates show ZTC550V and 55,000 kg maximum rated lifting capacity. The listing reports no accident damage, welding or structural reinforcement. Units may be purchased individually or as a lot; confirm the selected unit, nameplate, documents, current readings, condition, price and availability.",
+    "images": [
+      "/catalogue-images/122580_0.webp",
+      "/catalogue-images/122580_1.webp",
+      "/catalogue-images/122580_2.webp",
+      "/catalogue-images/122580_3.webp",
+      "/catalogue-images/122580_4.webp",
+      "/catalogue-images/122580_5.webp",
+      "/catalogue-images/122580_6.webp",
+      "/catalogue-images/122580_7.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-19"
+  },
+  {
+    "code": "121993",
+    "make": "SANY",
+    "model": "STC500E5",
+    "year": "2021",
+    "brief": "50 t crane / 45.5 m boom / 9.8 t counterweight",
+    "capacity": 50,
+    "note": "The listing reports a 45.5 m main boom, 9.8 t counterweight with self-loading system, more than 6,000 operating hours and more than 10,000 km. SANY branding and the crane configuration are visible in the photographed unit. Confirm the crane nameplate, exact readings, registration documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/121993_0.webp",
+      "/catalogue-images/121993_1.webp",
+      "/catalogue-images/121993_2.webp",
+      "/catalogue-images/121993_3.webp",
+      "/catalogue-images/121993_4.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-19",
+    "priceUsd": 74664
+  },
+  {
+    "code": "122579",
+    "make": "SANY",
+    "model": "STC200C5",
+    "year": "2018",
+    "brief": "20 t crane / push-rod controls",
+    "capacity": 20,
+    "note": "July 2018 manufacture is reported. The listing states push-rod controls, normal working condition and no accident damage. SANY branding and the crane configuration are visible in the supplied photographs. Confirm the crane nameplate, registration documents, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122579_0.webp",
+      "/catalogue-images/122579_1.webp",
+      "/catalogue-images/122579_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-18",
+    "priceUsd": 21970
+  },
+  {
+    "code": "122578",
+    "make": "XCMG",
+    "model": "QY50K-1",
+    "year": "2009",
+    "brief": "50 t crane / jib reported",
+    "capacity": 50,
+    "note": "October 2009 manufacture is reported. The listing states normal working condition, good overall condition, a jib and insurance valid through October 2027, with transfer by agreement. XCMG branding and QY50K-1 marking are visible in the supplied photograph. Confirm the crane nameplate, transfer documents, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122578_0.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-18",
+    "priceUsd": 25746
+  },
+  {
+    "code": "122577",
+    "make": "XCMG",
+    "model": "QY25K5-1 (as listed)",
+    "year": "2014",
+    "brief": "25 t crane / China III",
+    "capacity": 25,
+    "note": "May 2014 manufacture and June 2014 registration are reported. The listing states China III emissions, complete documents, annual inspection and insurance valid through June 2027, working air conditioning, no accident damage and repainting to the upper and lower cabs. Confirm the crane nameplate, exact model, registration and transfer documents, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122577_0.webp",
+      "/catalogue-images/122577_1.webp",
+      "/catalogue-images/122577_2.webp",
+      "/catalogue-images/122577_3.webp",
+      "/catalogue-images/122577_4.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-18",
+    "priceUsd": 15791
+  },
+  {
     "code": "122576",
     "make": "SANY",
     "model": "STC200C5",
