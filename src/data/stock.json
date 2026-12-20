@@ -1,5 +1,115 @@
 [
   {
+    "code": "122588",
+    "make": "XINGZHI",
+    "model": "5 t Spider Crane",
+    "year": "2025",
+    "brief": "5 t spider crane / five-section 15.8 m boom",
+    "capacity": 5,
+    "note": "The listing reports 2025 manufacture, a five-section 15.8 m boom and 5 t rated lifting capacity. XINGZHI branding, the spider-crane configuration and a specification sheet are visible in the supplied images. Confirm the machine nameplate, exact model, documents, current readings, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122588_0.webp",
+      "/catalogue-images/122588_1.webp",
+      "/catalogue-images/122588_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-20",
+    "priceUsd": 17164
+  },
+  {
+    "code": "122586",
+    "make": "XCMG",
+    "model": "200 t All-Terrain Crane",
+    "year": "2018",
+    "brief": "200 t crane / 73 m main boom / 74 t counterweight",
+    "capacity": 200,
+    "note": "The listing reports 2018 manufacture, single-engine configuration, a 73 m main boom, 74 t counterweight, six-section 44 m jib, two hooks and no outrigger pads. The photographed XCMG plate shows 200,000 kg maximum rated lifting capacity; the display shows 76,392.8 km. Confirm the exact commercial model, operating hours, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122586_0.webp",
+      "/catalogue-images/122586_1.webp",
+      "/catalogue-images/122586_2.webp",
+      "/catalogue-images/122586_3.webp",
+      "/catalogue-images/122586_4.webp",
+      "/catalogue-images/122586_5.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-20",
+    "priceUsd": 197388
+  },
+  {
+    "code": "122585",
+    "make": "ZOOMLION",
+    "model": "25H",
+    "year": "2021",
+    "brief": "Crane / capacity to confirm / 42 m boom",
+    "capacity": null,
+    "note": "March 2021 manufacture is reported. The listing states a 42 m boom, wheel-reduction axles, original paint and no accident damage; the photographed display shows 3,615.1 operating hours. ZOOMLION branding and the crane configuration are visible in the supplied photographs. Confirm the crane nameplate, rated capacity, current mileage, documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122585_0.webp",
+      "/catalogue-images/122585_1.webp",
+      "/catalogue-images/122585_2.webp",
+      "/catalogue-images/122585_3.webp",
+      "/catalogue-images/122585_4.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-20",
+    "priceUsd": 44627
+  },
+  {
+    "code": "122584",
+    "make": "SANY",
+    "model": "STC120T5",
+    "year": "2025",
+    "brief": "Crane / capacity to confirm / short-wheelbase configuration",
+    "capacity": null,
+    "note": "The listing reports 2025 manufacture, short-wheelbase configuration and approximately 900 operating hours. SANY branding and STC120T5 markings are visible on the photographed unit. Confirm the crane nameplate, rated capacity, exact readings, registration documents, detailed condition and availability.",
+    "images": [
+      "/catalogue-images/122584_0.webp",
+      "/catalogue-images/122584_1.webp",
+      "/catalogue-images/122584_2.webp",
+      "/catalogue-images/122584_3.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-20",
+    "priceUsd": 56299
+  },
+  {
+    "code": "122583",
+    "make": "SANY",
+    "model": "STC700T5",
+    "year": "2020",
+    "brief": "Crane / capacity to confirm",
+    "capacity": null,
+    "note": "September 2020 manufacture is reported. The listing describes excellent condition and no accident damage. SANY branding and STC700T5 markings are visible on the photographed unit; the display shows 16,672.15 km. Confirm the crane nameplate, rated capacity, operating hours, documents, detailed condition, price and availability.",
+    "images": [
+      "/catalogue-images/122583_0.webp",
+      "/catalogue-images/122583_1.webp",
+      "/catalogue-images/122583_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-20"
+  },
+  {
+    "code": "122582",
+    "make": "SANY",
+    "model": "STC250C5-8 Pro",
+    "year": "2024",
+    "brief": "Crane / capacity to confirm",
+    "capacity": null,
+    "note": "April 2024 manufacture is reported. The listing states excellent condition with inspection and insurance current. SANY branding and the crane configuration are visible in the supplied photograph. Confirm the crane nameplate, rated capacity, registration and insurance documents, current readings, detailed condition, price and availability.",
+    "images": [
+      "/catalogue-images/122582_0.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-20"
+  },
+  {
     "code": "122581",
     "make": "ZOOMLION",
     "model": "ZTC250A",
