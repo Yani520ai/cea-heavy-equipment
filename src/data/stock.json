@@ -1,5 +1,56 @@
 [
   {
+    "code": "122600",
+    "make": "ZOOMLION",
+    "model": "30V (as listed)",
+    "year": "2012",
+    "brief": "Truck crane / rated capacity to confirm",
+    "capacity": null,
+    "note": "The album reports February 2012 and describes the crane as a 30V in working condition. ZOOMLION branding and the truck-crane configuration are visible in the photos. Confirm the exact model, manufacture and registration dates, rated capacity, current readings, condition and availability.",
+    "priceUsd": 18194,
+    "images": [
+      "/catalogue-images/122600_0.webp",
+      "/catalogue-images/122600_1.webp",
+      "/catalogue-images/122600_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-24"
+  },
+  {
+    "code": "122597",
+    "make": "XCMG",
+    "model": "XCT200",
+    "year": "2026",
+    "brief": "Truck crane / 88 m main boom / 60 t counterweight reported",
+    "capacity": null,
+    "note": "XCMG XCT200 markings are visible on the crane. The album reports 2026, an eight-section 88 m boom and a 60 t counterweight package. Confirm the manufacture date, nameplate rating, load chart, included counterweights, current readings, condition and availability.",
+    "images": [
+      "/catalogue-images/122597_0.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-24"
+  },
+  {
+    "code": "122595",
+    "make": "LIUGONG",
+    "model": "TC250C5K",
+    "year": "2021",
+    "brief": "Truck crane / China V / 4,828.4 crane operating hours shown",
+    "capacity": null,
+    "note": "LIUGONG TC250C5K markings are visible. The album reports March 2021 and China V emissions. The photographed display shows 4,828.4 crane operating hours, 5,582.0 total operating hours and 15,135 km. Confirm the manufacture and registration dates, rated capacity, load chart, current readings, condition and availability.",
+    "images": [
+      "/catalogue-images/122595_0.webp",
+      "/catalogue-images/122595_1.webp",
+      "/catalogue-images/122595_2.webp",
+      "/catalogue-images/122595_3.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-24"
+  },
+  {
     "code": "122594",
     "make": "SANY",
     "model": "250E5P",
