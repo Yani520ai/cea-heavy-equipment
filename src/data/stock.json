@@ -1,5 +1,41 @@
 [
   {
+    "code": "122603",
+    "make": "ZOOMLION",
+    "model": "25V4 (as listed)",
+    "year": "2018",
+    "brief": "Truck crane / four-section boom",
+    "capacity": null,
+    "note": "The album reports September 2018 manufacture, November registration and a four-section boom. The photos show ZOOMLION branding and the truck-crane configuration. Confirm the exact nameplate model, rated capacity, registration documents, current readings, condition and availability.",
+    "priceUsd": 21970,
+    "images": [
+      "/catalogue-images/122603_0.webp",
+      "/catalogue-images/122603_1.webp",
+      "/catalogue-images/122603_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-25"
+  },
+  {
+    "code": "122602",
+    "make": "ZOOMLION",
+    "model": "251V (as listed)",
+    "year": "2020",
+    "brief": "Truck crane / 6.5 t counterweight reported",
+    "capacity": null,
+    "note": "The album reports 2020 manufacture, a Weichai WP8 engine rated at 320 hp, an ECO mode, a tilting operator cab and a 6.5 t counterweight. Confirm the exact nameplate model, rated capacity, included counterweights, current readings, condition, price and availability.",
+    "images": [
+      "/catalogue-images/122602_0.webp",
+      "/catalogue-images/122602_1.webp",
+      "/catalogue-images/122602_2.webp",
+      "/catalogue-images/122602_3.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-25"
+  },
+  {
     "code": "122600",
     "make": "ZOOMLION",
     "model": "30V (as listed)",
@@ -138,7 +174,8 @@
     ],
     "category": "crane",
     "releaseRequired": false,
-    "listedOn": "2026-12-21"
+    "listedOn": "2026-12-21",
+    "priceUsd": 85821
   },
   {
     "code": "122519",
