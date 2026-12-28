@@ -1,5 +1,58 @@
 [
   {
+    "code": "122607",
+    "make": "ZOOMLION",
+    "model": "400A (as listed)",
+    "year": "2022",
+    "brief": "All-terrain crane / 150 t counterweight reported",
+    "capacity": null,
+    "note": "The album reports May 2022 manufacture, 150 t of counterweights, 130 t and 80 t hooks, a 48 m light-duty jib, a 28 m heavy-duty jib and four 2.2 m × 2.2 m outrigger mats. Confirm the exact nameplate model, rated lifting capacity, load chart, included equipment, condition and availability.",
+    "images": [
+      "/catalogue-images/122607_0.webp",
+      "/catalogue-images/122607_1.webp",
+      "/catalogue-images/122607_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-28"
+  },
+  {
+    "code": "122606",
+    "make": "ZOOMLION",
+    "model": "ZTC1300H853 (130H8)",
+    "year": "2020",
+    "brief": "Truck crane / 6,589 operating hours recorded",
+    "capacity": null,
+    "note": "The album reports November 2020 manufacture. The equipment-monitoring screen identifies the model as ZTC1300H853 and shows 6,589 cumulative operating hours and 60 t of movable counterweight as of October 2026. Confirm the nameplate, rated lifting capacity, current readings, counterweight package, condition and availability.",
+    "images": [
+      "/catalogue-images/122606_0.webp",
+      "/catalogue-images/122606_1.webp",
+      "/catalogue-images/122606_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-28"
+  },
+  {
+    "code": "122604",
+    "make": "XCMG",
+    "model": "XCT25",
+    "year": "2017",
+    "brief": "Truck crane / China V reported",
+    "capacity": null,
+    "note": "XCMG XCT25 markings are visible on the boom. The album reports October 2017, China V emissions and complete documents. Confirm the manufacture and registration dates, rated lifting capacity, documents, current readings, condition and availability.",
+    "priceUsd": 29179,
+    "images": [
+      "/catalogue-images/122604_0.webp",
+      "/catalogue-images/122604_1.webp",
+      "/catalogue-images/122604_2.webp",
+      "/catalogue-images/122604_3.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-28"
+  },
+  {
     "code": "122603",
     "make": "ZOOMLION",
     "model": "25V4 (as listed)",
