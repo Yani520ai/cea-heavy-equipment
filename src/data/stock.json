@@ -1,5 +1,77 @@
 [
   {
+    "code": "122614",
+    "make": "XCMG",
+    "model": "25K5F-1",
+    "year": "2022",
+    "brief": "25 t crane / 6,298 engine hours shown",
+    "capacity": 25,
+    "note": "October 2022 manufacture reported. The dashboard photo shows 6,298 engine hours and 15,695 km on the odometer. Confirm current readings, configuration, condition and availability.",
+    "images": [
+      "/catalogue-images/122614_0.webp",
+      "/catalogue-images/122614_1.webp",
+      "/catalogue-images/122614_2.webp",
+      "/catalogue-images/122614_3.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-29"
+  },
+  {
+    "code": "122613",
+    "make": "ZOOMLION",
+    "model": "121V4",
+    "year": "2022",
+    "brief": "China VI emissions reported",
+    "capacity": null,
+    "note": "The listing gives November 2022 without specifying whether this is the manufacture or registration date. China VI emissions are reported. Confirm rated lifting capacity, condition and availability.",
+    "images": [
+      "/catalogue-images/122613_0.webp",
+      "/catalogue-images/122613_1.webp",
+      "/catalogue-images/122613_2.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-29",
+    "priceUsd": 40851
+  },
+  {
+    "code": "122611",
+    "make": "XCMG",
+    "model": "XCT110",
+    "year": "2018",
+    "brief": "110 t crane / 73 m main boom reported",
+    "capacity": 110,
+    "note": "The listing reports a 73 m main boom, 32 m jib, 40 t counterweight, Weichai carrier and superstructure engines, an Allison transmission and a five-axle carrier with Meritor axles. Confirm configuration, condition and availability.",
+    "images": [
+      "/catalogue-images/122611_0.webp",
+      "/catalogue-images/122611_1.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-29"
+  },
+  {
+    "code": "122608",
+    "make": "XCMG",
+    "model": "50KA",
+    "year": "2020",
+    "brief": "50 t rated capacity / 43.5 m main boom reported",
+    "capacity": 50,
+    "note": "The nameplate shows August 2020 manufacture, vehicle model XZJ5428JQZ50K and 50 t rated capacity at a 3 m radius. The dashboard shows 6,755 engine hours. The listing reports a 43.5 m main boom, 6.5 t of original counterweight plus 3 t of added counterweight, and replacement of the four front steering tires. Confirm current readings, configuration, condition and availability.",
+    "images": [
+      "/catalogue-images/122608_0.webp",
+      "/catalogue-images/122608_1.webp",
+      "/catalogue-images/122608_2.webp",
+      "/catalogue-images/122608_3.webp",
+      "/catalogue-images/122608_4.webp"
+    ],
+    "category": "crane",
+    "releaseRequired": false,
+    "listedOn": "2026-12-29",
+    "priceUsd": 64881
+  },
+  {
     "code": "122607",
     "make": "ZOOMLION",
     "model": "400A (as listed)",
